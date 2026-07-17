@@ -5,7 +5,7 @@ pipeline {
         // 🚨 REPLACE THESE 3 VARIABLES 🚨
         AWS_REGION = 'ap-south-2' // I noticed this region in your previous logs, change if needed!
         AWS_ACCOUNT_ID = '188620291760' // Put your 12-digit AWS Account ID here
-        GITOPS_REPO = 'git@github.com:ragul21/node-app-gitops.git repo' // The SSH URL of your second repo
+        GITOPS_REPO = 'git@github.com:ragul21/node-app-gitops.git' // The SSH URL of your second repo
         
         // Do not change these
         ECR_REPO_NAME = 'simple-node-app'
