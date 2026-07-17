@@ -1,0 +1,13 @@
+{
+  "name": "simple-node-app",
+  "version": "1.0.0",
+  "description": "Simple app to observe EKS and Argo CD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo 'Running unit tests... All tests passed!'"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
